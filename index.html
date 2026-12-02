@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VR PHYSIO CARE | Physiotherapy & Rehabilitation Clinic in Kaulkhed, Akola</title>
+<meta name="description" content="VR PHYSIO CARE by Dr. Shreyash Bhagat – physiotherapy and rehabilitation clinic in Kaulkhed, Akola. Back pain, knee, shoulder, sports injury and post-operative rehabilitation. Enquire on WhatsApp.">
+<meta name="theme-color" content="#0b5ea8">
+<meta property="og:title" content="VR PHYSIO CARE – Physiotherapy & Rehabilitation, Akola">
+<meta property="og:description" content="Personalized physiotherapy and rehabilitation care in Kaulkhed, Akola. Book your appointment enquiry on WhatsApp.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"PhysicalTherapy","name":"VR PHYSIO CARE - By Dr. Shreyash Bhagat","telephone":"+919322643369","address":{"@type":"PostalAddress","streetAddress":"Shop No. 10, Infront of Gurukrupa Supershopie, Gajanan Estate, Lahariya Nagar, Kaulkhed","addressLocality":"Akola","addressRegion":"Maharashtra","postalCode":"444004","addressCountry":"IN"}}
+</script>
+<style>
+:root{
+  --blue:#0b5ea8; --blue-d:#084a86; --navy:#0a2540; --teal:#0e9aa7; --green:#2bb58a;
+  --ink:#1b2b3c; --muted:#5b6b7b; --line:#e4ecf3; --soft:#f3f8fb; --white:#fff;
+  --wa:#25d366; --wa-d:#1ebe5a;
+  --r:20px; --shadow:0 10px 30px rgba(10,37,64,.08); --shadow-h:0 18px 44px rgba(10,37,64,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:#fff;line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.15;color:var(--navy)}
+.container{width:min(1180px,100% - 40px);margin-inline:auto}
+section{padding:96px 0}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin-bottom:14px}
+.sec-head{max-width:680px;margin-bottom:48px}
+.sec-head.center{margin-inline:auto;text-align:center}
+.sec-head h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin-bottom:14px}
+.sec-head p{color:var(--muted);font-size:1.05rem}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 26px;border-radius:999px;font-weight:600;font-size:.97rem;border:2px solid transparent;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s,color .25s;font-family:inherit}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-primary{background:var(--wa);color:#fff;box-shadow:0 8px 22px rgba(37,211,102,.35)}
+.btn-primary:hover{background:var(--wa-d);box-shadow:0 12px 28px rgba(37,211,102,.45)}
+.btn-blue{background:var(--blue);color:#fff;box-shadow:0 8px 22px rgba(11,94,168,.28)}
+.btn-blue:hover{background:var(--blue-d)}
+.btn-ghost{background:#fff;color:var(--blue);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--blue);box-shadow:var(--shadow)}
+.btn-sm{padding:10px 18px;font-size:.88rem}
+
+/* Header */
+header{position:fixed;inset:0 0 auto 0;z-index:100;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:box-shadow .3s,border-color .3s}
+header.scrolled{box-shadow:0 4px 24px rgba(10,37,64,.08);border-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-mark{width:44px;height:44px;border-radius:13px;background:linear-gradient(135deg,var(--blue),var(--teal));display:grid;place-items:center;color:#fff;font-family:'Fraunces',serif;font-weight:700;font-size:1.05rem;letter-spacing:.02em;box-shadow:0 6px 16px rgba(11,94,168,.3)}
+.brand-text{line-height:1.15}
+.brand-text strong{display:block;font-size:1.02rem;letter-spacing:.06em;color:var(--navy)}
+.brand-text span{font-size:.72rem;color:var(--muted);letter-spacing:.03em}
+.menu{display:flex;align-items:center;gap:6px;list-style:none}
+.menu a.link{padding:10px 14px;border-radius:10px;font-weight:500;font-size:.95rem;color:var(--ink);transition:background .2s,color .2s}
+.menu a.link:hover,.menu a.link.active{background:var(--soft);color:var(--blue)}
+.menu .btn{margin-left:10px}
+.burger{display:none;width:46px;height:46px;border:1px solid var(--line);border-radius:12px;background:#fff;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.burger span{display:block;width:20px;height:2px;background:var(--navy);border-radius:2px;transition:transform .3s,opacity .3s}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{padding:140px 0 90px;background:radial-gradient(900px 500px at 90% 0%,rgba(14,154,167,.12),transparent 60%),radial-gradient(700px 420px at 0% 100%,rgba(43,181,138,.1),transparent 60%),#fff}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#e8f4fb;color:var(--blue);padding:8px 16px;border-radius:999px;font-size:.84rem;font-weight:600;margin-bottom:22px}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(43,181,138,.25)}
+.hero h1{font-size:clamp(2.4rem,5.4vw,4rem);letter-spacing:-.01em;margin-bottom:22px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--blue),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:1.15rem;color:var(--muted);max-width:540px;margin-bottom:32px}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:34px}
+.trust{display:flex;flex-wrap:wrap;gap:12px}
+.trust-item{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);padding:10px 16px;border-radius:14px;box-shadow:var(--shadow);font-size:.86rem}
+.trust-item b{font-size:1.15rem;color:var(--navy);font-family:'Fraunces',serif}
+.stars{color:#f5a623;letter-spacing:1px;font-size:.95rem}
+.trust-item small{display:block;color:var(--muted);font-size:.76rem;line-height:1.3}
+.hero-visual{position:relative}
+.hero-img{border-radius:28px;overflow:hidden;aspect-ratio:4/4.6;box-shadow:var(--shadow-h);background:linear-gradient(135deg,#d7ecf6,#cfeee6)}
+.hero-img img{width:100%;height:100%;object-fit:cover}
+.float-card{position:absolute;background:#fff;border-radius:18px;padding:14px 18px;box-shadow:var(--shadow-h);display:flex;align-items:center;gap:12px;font-size:.88rem;animation:bob 6s ease-in-out infinite}
+.float-card .ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:#e6f6f3;color:var(--teal)}
+.float-card .ic svg{width:22px;height:22px}
+.float-card strong{display:block;color:var(--navy);line-height:1.2}
+.float-card span{color:var(--muted);font-size:.78rem}
+.fc1{left:-28px;bottom:48px}
+.fc2{right:-18px;top:36px;animation-delay:-3s}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+
+/* About */
+.about{background:var(--soft)}
+.about-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:64px;align-items:center}
+.about-imgs{position:relative;padding-bottom:40px}
+.about-imgs .a1{border-radius:24px;overflow:hidden;aspect-ratio:4/4.4;box-shadow:var(--shadow-h);background:#d7ecf6}
+.about-imgs .a2{position:absolute;right:-24px;bottom:0;width:52%;border-radius:20px;overflow:hidden;aspect-ratio:1;border:6px solid var(--soft);box-shadow:var(--shadow-h);background:#cfeee6}
+.about-imgs img{width:100%;height:100%;object-fit:cover}
+.about h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin-bottom:20px}
+.about p{color:var(--muted);margin-bottom:16px;font-size:1.04rem}
+.doc-card{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 22px;margin:26px 0 28px;box-shadow:var(--shadow)}
+.doc-avatar{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--teal));color:#fff;display:grid;place-items:center;font-family:'Fraunces',serif;font-weight:700;font-size:1.15rem;flex:none}
+.doc-card strong{display:block;color:var(--navy);font-size:1.05rem}
+.doc-card span{color:var(--muted);font-size:.9rem}
+.checks{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 20px;margin-bottom:30px}
+.checks li{display:flex;gap:10px;align-items:flex-start;font-size:.95rem;color:var(--ink)}
+.checks svg{width:20px;height:20px;color:var(--green);flex:none;margin-top:3px}
+
+/* Treatments */
+.t-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:24px}
+.t-card{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .35s,box-shadow .35s}
+.t-card:hover{transform:translateY(-8px);box-shadow:var(--shadow-h)}
+.t-img{position:relative;aspect-ratio:16/11;overflow:hidden;background:linear-gradient(135deg,#d7ecf6,#cfeee6)}
+.t-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.t-card:hover .t-img img{transform:scale(1.07)}
+.t-img::after{content:"";position:absolute;inset:auto 0 0 0;height:50%;background:linear-gradient(to top,rgba(10,37,64,.45),transparent);pointer-events:none}
+.t-num{position:absolute;left:14px;bottom:12px;z-index:2;color:#fff;font-size:.78rem;font-weight:700;letter-spacing:.1em}
+.t-body{padding:22px;display:flex;flex-direction:column;flex:1}
+.t-body h3{font-size:1.18rem;margin-bottom:10px}
+.t-body p{color:var(--muted);font-size:.93rem;margin-bottom:20px;flex:1}
+.t-body .btn{width:100%}
+.img-fallback{display:grid;place-items:center;color:var(--teal);width:100%;height:100%;background:linear-gradient(135deg,#d7ecf6,#cfeee6)}
+.img-fallback svg{width:64px;height:64px;opacity:.7}
+.disclaimer{margin-top:34px;text-align:center;color:var(--muted);font-size:.88rem}
+
+/* Why */
+.why{background:linear-gradient(160deg,var(--navy),#0d3a63);color:#fff;position:relative;overflow:hidden}
+.why::before{content:"";position:absolute;width:520px;height:520px;right:-160px;top:-160px;border-radius:50%;background:radial-gradient(circle,rgba(14,154,167,.35),transparent 70%)}
+.why .sec-head h2{color:#fff}
+.why .sec-head p{color:#b9cbe0}
+.why .eyebrow{color:#6fe0d0}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;position:relative}
+.why-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--r);padding:30px;transition:transform .3s,background .3s}
+.why-card:hover{transform:translateY(-6px);background:rgba(255,255,255,.1)}
+.why-ic{width:54px;height:54px;border-radius:15px;background:linear-gradient(135deg,var(--teal),var(--green));display:grid;place-items:center;margin-bottom:20px}
+.why-ic svg{width:26px;height:26px;color:#fff}
+.why-card h3{color:#fff;font-size:1.15rem;margin-bottom:10px}
+.why-card p{color:#b9cbe0;font-size:.94rem}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;position:relative}
+.steps::before{content:"";position:absolute;top:44px;left:16.6%;right:16.6%;height:2px;background:repeating-linear-gradient(90deg,var(--teal) 0 8px,transparent 8px 16px);opacity:.5}
+.step{text-align:center;position:relative;padding:0 10px}
+.step-n{width:88px;height:88px;margin:0 auto 22px;border-radius:50%;background:#fff;border:2px solid var(--line);display:grid;place-items:center;box-shadow:var(--shadow);position:relative;z-index:1;color:var(--blue)}
+.step-n svg{width:36px;height:36px}
+.step-n b{position:absolute;top:-6px;right:-6px;width:30px;height:30px;border-radius:50%;background:var(--blue);color:#fff;font-size:.85rem;display:grid;place-items:center;font-family:'Fraunces',serif}
+.step h3{font-size:1.2rem;margin-bottom:8px}
+.step p{color:var(--muted);font-size:.95rem;max-width:300px;margin:0 auto}
+
+/* Reviews */
+.reviews{background:var(--soft)}
+.rate-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:860px;margin:0 auto 32px}
+.rate-card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:36px;text-align:center;box-shadow:var(--shadow);transition:transform .3s}
+.rate-card:hover{transform:translateY(-5px)}
+.rate-card .src{font-size:.82rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.rate-card .score{font-family:'Fraunces',serif;font-size:3.6rem;font-weight:700;color:var(--navy);line-height:1}
+.rate-card .score small{font-size:1.2rem;color:var(--muted);font-weight:600}
+.rate-card .stars{font-size:1.2rem;margin:10px 0 8px}
+.rate-card p{color:var(--muted);font-size:.9rem}
+.rate-note{text-align:center;max-width:620px;margin:0 auto 28px;color:var(--muted);font-size:.92rem}
+.center-btn{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+
+/* FAQ */
+.faq-wrap{max-width:820px;margin:0 auto}
+.faq-item{border:1px solid var(--line);border-radius:16px;margin-bottom:14px;background:#fff;overflow:hidden;transition:box-shadow .3s,border-color .3s}
+.faq-item.open{box-shadow:var(--shadow);border-color:#bfe0ea}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:20px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;font-family:inherit;font-size:1.04rem;font-weight:600;color:var(--navy);cursor:pointer}
+.faq-q .pm{width:32px;height:32px;border-radius:50%;background:var(--soft);display:grid;place-items:center;flex:none;transition:transform .3s,background .3s,color .3s;color:var(--blue)}
+.faq-q .pm svg{width:16px;height:16px}
+.faq-item.open .pm{transform:rotate(45deg);background:var(--blue);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.faq-a p{padding:0 24px 22px;color:var(--muted);font-size:.98rem}
+
+/* Contact */
+.contact{background:var(--soft)}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:32px;align-items:stretch}
+.contact-card{background:#fff;border:1px solid var(--line);border-radius:26px;padding:38px;box-shadow:var(--shadow)}
+.contact-card h2{font-size:1.9rem;margin-bottom:6px}
+.contact-card .sub{color:var(--teal);font-weight:600;margin-bottom:26px}
+.c-row{display:flex;gap:16px;margin-bottom:22px}
+.c-ic{width:46px;height:46px;border-radius:14px;background:#e8f4fb;color:var(--blue);display:grid;place-items:center;flex:none}
+.c-ic svg{width:22px;height:22px}
+.c-row small{display:block;font-size:.76rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.c-row a:hover{color:var(--blue)}
+.c-row div{font-size:.98rem;color:var(--ink)}
+.contact-btns{display:flex;flex-direction:column;gap:12px;margin-top:28px}
+.map{border-radius:26px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);min-height:420px;background:#e8f0f5}
+.map iframe{width:100%;height:100%;min-height:420px;border:0;display:block}
+
+/* Footer */
+footer{background:var(--navy);color:#b9cbe0;padding:72px 0 0}
+.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1.2fr 1.3fr;gap:40px;padding-bottom:48px}
+footer .brand-text strong{color:#fff}
+footer .brand-text span{color:#8fa6bf}
+footer p{font-size:.92rem;margin-top:16px;max-width:300px}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:18px;letter-spacing:.04em}
+footer ul{list-style:none}
+footer li{margin-bottom:10px;font-size:.92rem}
+footer a:hover{color:#6fe0d0}
+.f-bottom{border-top:1px solid rgba(255,255,255,.1);padding:22px 0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.85rem}
+
+/* Floating WA */
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:90;width:62px;height:62px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 10px 28px rgba(37,211,102,.5);transition:transform .25s}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:32px;height:32px}
+.wa-float::before{content:"";position:absolute;inset:0;border-radius:50%;background:var(--wa);z-index:-1;animation:ping 2.2s infinite}
+@keyframes ping{0%{transform:scale(1);opacity:.55}100%{transform:scale(1.7);opacity:0}}
+.wa-tip{position:fixed;right:92px;bottom:32px;z-index:90;background:#fff;color:var(--navy);padding:9px 16px;border-radius:12px;font-size:.84rem;font-weight:600;box-shadow:var(--shadow-h);opacity:0;transform:translateX(10px);transition:.35s;pointer-events:none;white-space:nowrap}
+.wa-tip.show{opacity:1;transform:none}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+
+/* Responsive */
+@media(max-width:1020px){
+  .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+  .hero-visual{max-width:560px;margin-inline:auto;width:100%}
+  .about-imgs{max-width:520px;margin-inline:auto;width:100%}
+  .why-grid{grid-template-columns:1fr 1fr}
+  .f-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:860px){
+  .burger{display:flex}
+  .menu{position:fixed;inset:76px 0 auto 0;background:#fff;flex-direction:column;align-items:stretch;padding:14px 20px 26px;gap:4px;border-bottom:1px solid var(--line);box-shadow:0 20px 30px rgba(10,37,64,.1);transform:translateY(-12px);opacity:0;visibility:hidden;transition:.3s}
+  .menu.open{transform:none;opacity:1;visibility:visible}
+  .menu a.link{display:block;padding:14px 12px}
+  .menu .btn{margin:10px 0 0}
+}
+@media(max-width:720px){
+  section{padding:68px 0}
+  .hero{padding:112px 0 64px}
+  .why-grid,.rate-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr;gap:36px}
+  .steps::before{display:none}
+  .checks{grid-template-columns:1fr}
+  .fc1{left:8px;bottom:16px}.fc2{right:8px;top:12px}
+  .float-card{padding:10px 14px}
+  .about-imgs .a2{right:-6px}
+  .contact-card{padding:28px 22px}
+  .f-grid{grid-template-columns:1fr}
+  .wa-tip{display:none}
+  .cta-row .btn{flex:1 1 100%}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M20.52 3.48A11.86 11.86 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.96L0 24l6.3-1.65a11.9 11.9 0 0 0 5.74 1.46h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.42-8.43ZM12.05 21.8h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.87 9.87 0 0 1-1.51-5.27c0-5.46 4.45-9.9 9.92-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.45 9.9-9.92 9.9Zm5.44-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></g></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8Z"/></symbol>
+  <symbol id="i-run" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="4" r="2"/><path d="m6 21 4-6 3 2v4M10 15l1-5 4 1 3 3M8 11l3-3 3 .5"/></g></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 10 5-10 5L2 7l10-5Z"/><path d="m2 12 10 5 10-5M2 17l10 5 10-5"/></g></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></g></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M21 12a8.5 8.5 0 0 1-12.3 7.6L3 21l1.5-5.4A8.5 8.5 0 1 1 21 12Z"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></symbol>
+  <symbol id="i-bone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M17 3a3 3 0 0 0-3 3c0 .5.1.9.3 1.3L7.3 14.3A3 3 0 1 0 3 18a3 3 0 0 0 4.7 2.7c.4.2.8.3 1.3.3a3 3 0 0 0 3-3c0-.5-.1-.9-.3-1.3l7-7c.4.2.8.3 1.3.3a3 3 0 0 0 0-6 3 3 0 0 0-1.7.5A3 3 0 0 0 17 3Z"/></symbol>
+</svg>
+
+<header id="header">
+  <div class="container nav">
+    <a href="#home" class="brand" aria-label="VR PHYSIO CARE home">
+      <span class="brand-mark">VR</span>
+      <span class="brand-text"><strong>VR PHYSIO CARE</strong><span>By Dr. Shreyash Bhagat</span></span>
+    </a>
+    <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <ul class="menu" id="menu">
+      <li><a class="link" href="#home">Home</a></li>
+      <li><a class="link" href="#about">About</a></li>
+      <li><a class="link" href="#treatments">Treatments</a></li>
+      <li><a class="link" href="#why">Why Choose Us</a></li>
+      <li><a class="link" href="#contact">Contact</a></li>
+      <li><a class="btn btn-primary btn-sm wa-link" data-msg="Hello VR PHYSIO CARE, I would like to enquire about booking a physiotherapy appointment." href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Book Appointment</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div>
+      <span class="pill reveal"><i></i>Physiotherapy &amp; Rehabilitation · Kaulkhed, Akola</span>
+      <h1 class="reveal d1">Move Better. Feel Better. <em>Live Pain-Free.</em></h1>
+      <p class="lead reveal d2">Personalized physiotherapy and rehabilitation care to help you recover, regain mobility and return to the activities you love.</p>
+      <div class="cta-row reveal d2">
+        <a class="btn btn-primary wa-link" data-msg="Hello VR PHYSIO CARE, I would like to enquire about booking a physiotherapy appointment." href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Book Appointment</a>
+        <a class="btn btn-ghost" href="#treatments">Explore Treatments</a>
+      </div>
+      <div class="trust reveal d3">
+        <div class="trust-item"><b>5.0</b><div><span class="stars" aria-hidden="true">★★★★★</span><small>Google rating</small></div></div>
+        <div class="trust-item"><b>4.6</b><div><span class="stars" aria-hidden="true">★★★★★</span><small>Justdial · 6 ratings</small></div></div>
+      </div>
+    </div>
+    <div class="hero-visual reveal d2">
+      <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1597452485669-2c7bb5fef90d?auto=format&fit=crop&w=1000&q=80" alt="Physiotherapist treating a patient's leg during a rehabilitation session" fetchpriority="high" width="1000" height="1150">
+      </div>
+      <div class="float-card fc1"><div class="ic"><svg><use href="#i-heart"/></svg></div><div><strong>Dr. Shreyash Bhagat</strong><span>VR PHYSIO CARE</span></div></div>
+      <div class="float-card fc2"><div class="ic"><svg><use href="#i-pin"/></svg></div><div><strong>Kaulkhed, Akola</strong><span>Gajanan Estate</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div class="about-imgs reveal">
+      <div class="a1"><img loading="lazy" src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=900&q=75" alt="Physiotherapist performing manual therapy on a patient's back" width="900" height="990"></div>
+      <div class="a2"><img loading="lazy" src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=600&q=75" alt="Patient doing a guided stretching and mobility exercise" width="600" height="600"></div>
+    </div>
+    <div class="reveal d1">
+      <span class="eyebrow">About the Clinic</span>
+      <h2>Your Journey Towards Better Movement Starts Here.</h2>
+      <p>VR PHYSIO CARE is a physiotherapy and rehabilitation clinic in Kaulkhed, Akola, focused on helping people manage pain, recover from injury and surgery, and improve everyday movement.</p>
+      <p>Care at the clinic is led by Dr. Shreyash Bhagat, with an emphasis on understanding your concern first and building a rehabilitation approach around you.</p>
+      <div class="doc-card">
+        <div class="doc-avatar">SB</div>
+        <div><strong>Dr. Shreyash Bhagat</strong><span>Physiotherapist · VR PHYSIO CARE</span></div>
+      </div>
+      <ul class="checks">
+        <li><svg><use href="#i-check"/></svg>Pain &amp; mobility focus</li>
+        <li><svg><use href="#i-check"/></svg>Rehabilitation care</li>
+        <li><svg><use href="#i-check"/></svg>Conveniently located in Kaulkhed</li>
+        <li><svg><use href="#i-check"/></svg>Easy WhatsApp enquiries</li>
+      </ul>
+      <a class="btn btn-blue" href="#contact">Visit the Clinic</a>
+    </div>
+  </div>
+</section>
+
+<!-- TREATMENTS -->
+<section id="treatments">
+  <div class="container">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Treatments &amp; Services</span>
+      <h2>Physiotherapy Care for Every Stage of Recovery</h2>
+      <p>From everyday aches to post-surgical rehabilitation, tap any treatment to start a WhatsApp enquiry.</p>
+    </div>
+    <div class="t-grid" id="tGrid"></div>
+    <p class="disclaimer">The right physiotherapy plan depends on your diagnosis and clinical assessment. Individual results may vary.</p>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="why" id="why">
+  <div class="container">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Why Choose Us</span>
+      <h2>Why Choose VR PHYSIO CARE?</h2>
+      <p>Care that is centred on you, your movement and your goals.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal"><div class="why-ic"><svg><use href="#i-user"/></svg></div><h3>Personalized Rehabilitation</h3><p>Your plan is shaped around your condition, comfort and daily needs.</p></div>
+      <div class="why-card reveal d1"><div class="why-ic"><svg><use href="#i-run"/></svg></div><h3>Mobility &amp; Functional Recovery</h3><p>Focus on helping you move with confidence and return to everyday activities.</p></div>
+      <div class="why-card reveal d2"><div class="why-ic"><svg><use href="#i-layers"/></svg></div><h3>Multiple Treatment Options</h3><p>Support across musculoskeletal pain, sports, post-operative and neurological rehabilitation.</p></div>
+      <div class="why-card reveal"><div class="why-ic"><svg><use href="#i-pin"/></svg></div><h3>Convenient Location</h3><p>Easy to find at Gajanan Estate, in front of Gurukrupa Supershopie, Kaulkhed.</p></div>
+      <div class="why-card reveal d1"><div class="why-ic"><svg><use href="#i-chat"/></svg></div><h3>Direct Appointment Enquiries</h3><p>Message or call the clinic directly. No complicated forms or waiting on hold.</p></div>
+      <div class="why-card reveal d2"><div class="why-ic"><svg><use href="#i-heart"/></svg></div><h3>Patient-Focused Care</h3><p>Listening first, so your concerns and goals guide the way forward.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how">
+  <div class="container">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">How It Works</span>
+      <h2>Getting Started Is Simple</h2>
+      <p>Three easy steps from first message to your first session.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="step-n"><svg><use href="#i-chat"/></svg><b>1</b></div><h3>Contact the Clinic</h3><p>Send a WhatsApp message or call us to enquire about an appointment.</p></div>
+      <div class="step reveal d1"><div class="step-n"><svg><use href="#i-user"/></svg><b>2</b></div><h3>Discuss Your Concern</h3><p>Tell us about your pain, injury or recovery goals so we can guide you.</p></div>
+      <div class="step reveal d2"><div class="step-n"><svg><use href="#i-spark"/></svg><b>3</b></div><h3>Begin Your Physiotherapy Journey</h3><p>Start a rehabilitation plan tailored to your needs after assessment.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="container">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Patient Trust</span>
+      <h2>What Ratings Say About Us</h2>
+      <p>Published ratings from independent platforms, shown separately.</p>
+    </div>
+    <div class="rate-grid">
+      <div class="rate-card reveal"><div class="src">Google</div><div class="score">5.0<small> / 5</small></div><div class="stars" aria-hidden="true">★★★★★</div><p>Rating shown on the clinic's Google listing</p></div>
+      <div class="rate-card reveal d1"><div class="src">Justdial</div><div class="score">4.6<small> / 5</small></div><div class="stars" aria-hidden="true">★★★★★</div><p>Based on 6 ratings</p></div>
+    </div>
+    <p class="rate-note reveal">These platforms are independent and are not combined. The number of published ratings is small, so we invite you to see the listings for yourself.</p>
+    <div class="center-btn reveal">
+      <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=VR+PHYSIO+CARE+Kaulkhed+Akola+Maharashtra" target="_blank" rel="noopener">View on Google Maps</a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">FAQ</span>
+      <h2>Frequently Asked Questions</h2>
+    </div>
+    <div class="faq-wrap" id="faq-wrap">
+      <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">What conditions can physiotherapy help with?<span class="pm"><svg><use href="#i-plus"/></svg></span></button><div class="faq-a"><p>Physiotherapy is commonly used for back, neck, shoulder, knee, hip and ankle pain, muscular pain, sciatica, frozen shoulder, ankle sprains, arthritis, sports injuries, and rehabilitation after surgery or neurological conditions. The right approach depends on your individual assessment.</p></div></div>
+      <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">How can I book an appointment?<span class="pm"><svg><use href="#i-plus"/></svg></span></button><div class="faq-a"><p>Tap any Book Appointment button to message the clinic on WhatsApp, or call +91 93226 43369 directly. The clinic will help you with the next steps.</p></div></div>
+      <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">Where is VR PHYSIO CARE located?<span class="pm"><svg><use href="#i-plus"/></svg></span></button><div class="faq-a"><p>Shop No. 10, Infront of Gurukrupa Supershopie, Gajanan Estate, Lahariya Nagar, Kaulkhed, Akola, Maharashtra 444004. Use the Get Directions button in the Contact section to open Google Maps.</p></div></div>
+      <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">Do I need to consult before starting physiotherapy?<span class="pm"><svg><use href="#i-plus"/></svg></span></button><div class="faq-a"><p>An initial discussion and assessment helps the physiotherapist understand your condition and plan suitable care. If you have a medical diagnosis, reports or doctor's advice, it is helpful to share them.</p></div></div>
+      <div class="faq-item reveal"><button class="faq-q" aria-expanded="false">Can physiotherapy help with post-operative recovery?<span class="pm"><svg><use href="#i-plus"/></svg></span></button><div class="faq-a"><p>Physiotherapy often forms part of recovery after surgery, helping with movement, strength and function. The plan depends on your procedure and your surgeon's guidance, so please discuss your situation with the clinic.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Contact &amp; Location</span>
+      <h2>Book Your Appointment Enquiry</h2>
+      <p>Reach out on WhatsApp or call. We're happy to help.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card reveal">
+        <h2>VR PHYSIO CARE</h2>
+        <div class="sub">By Dr. Shreyash Bhagat</div>
+        <div class="c-row"><div class="c-ic"><svg><use href="#i-pin"/></svg></div><div><small>Address</small>Shop No. 10, Infront of Gurukrupa Supershopie, Gajanan Estate, Lahariya Nagar, Kaulkhed, Akola, Maharashtra 444004, India</div></div>
+        <div class="c-row"><div class="c-ic"><svg><use href="#i-phone"/></svg></div><div><small>Phone</small><a href="tel:+919322643369">+91 93226 43369</a></div></div>
+        <div class="c-row"><div class="c-ic"><svg><use href="#i-wa"/></svg></div><div><small>WhatsApp</small><a class="wa-link" data-msg="Hello VR PHYSIO CARE, I would like to enquire about booking a physiotherapy appointment." href="#" target="_blank" rel="noopener">+91 93226 43369</a></div></div>
+        <div class="contact-btns">
+          <a class="btn btn-primary wa-link" data-msg="Hello VR PHYSIO CARE, I would like to enquire about booking a physiotherapy appointment." href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Book on WhatsApp</a>
+          <a class="btn btn-blue" href="tel:+919322643369"><svg><use href="#i-phone"/></svg>Call Now</a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=VR+PHYSIO+CARE+Kaulkhed+Akola+Maharashtra" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Get Directions</a>
+        </div>
+      </div>
+      <div class="map reveal d1">
+        <iframe title="VR PHYSIO CARE location on Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=VR+PHYSIO+CARE+Kaulkhed+Akola+Maharashtra&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="f-grid">
+      <div>
+        <a href="#home" class="brand"><span class="brand-mark">VR</span><span class="brand-text"><strong>VR PHYSIO CARE</strong><span>By Dr. Shreyash Bhagat</span></span></a>
+        <p>Physiotherapy and rehabilitation care in Kaulkhed, Akola.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#treatments">Treatments</a></li><li><a href="#why">Why Choose Us</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Treatments</h4>
+        <ul id="fTreat"></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Shop No. 10, Infront of Gurukrupa Supershopie, Gajanan Estate, Lahariya Nagar, Kaulkhed, Akola, Maharashtra 444004</li>
+          <li><a href="tel:+919322643369">+91 93226 43369</a></li>
+          <li><a class="wa-link" data-msg="Hello VR PHYSIO CARE, I would like to enquire about booking a physiotherapy appointment." href="#" target="_blank" rel="noopener">Chat on WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom"><span>© <span id="yr">2026</span> VR PHYSIO CARE – By Dr. Shreyash Bhagat. All rights reserved.</span><span>Physiotherapy &amp; Rehabilitation, Akola</span></div>
+  </div>
+</footer>
+
+<span class="wa-tip" id="waTip">Chat with us on WhatsApp</span>
+<a class="wa-float wa-link" id="waFloat" data-msg="Hello VR PHYSIO CARE, I would like to enquire about booking a physiotherapy appointment." href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg><use href="#i-wa"/></svg></a>
+
+<script>
+(function(){
+  var NUM = "919322643369";
+  var U = function(id,w){return "https://images.unsplash.com/photo-"+id+"?auto=format&fit=crop&w="+(w||700)+"&q=75";};
+
+  var treatments = [
+    {n:"Back Pain Treatment", d:"Support for low back and upper back discomfort to help ease pain and improve movement.", img:"1519823551278-64ac92734fb1", alt:"Physiotherapist treating a patient's lower back"},
+    {n:"Neck Pain Treatment", d:"Care for neck stiffness and posture-related strain from desk work, sleep or daily habits.", img:"1544161515-4ab6ce6db874", alt:"Therapist working on a patient's neck and shoulders"},
+    {n:"Shoulder Pain & Frozen Shoulder", d:"Gentle mobility and strengthening work to restore comfortable shoulder movement.", img:"1583454110551-21f2fa2afe61", alt:"Shoulder rehabilitation exercise with a physiotherapist"},
+    {n:"Knee Pain & Joint Rehabilitation", d:"Exercise-based rehabilitation for knee and joint pain, stiffness and reduced mobility.", img:"1597452485669-2c7bb5fef90d", alt:"Knee rehabilitation session with a physiotherapist"},
+    {n:"Sports Injury Rehabilitation", d:"Structured recovery for sprains, strains and training injuries to help you return to activity.", img:"1552674605-db6ffd4facb5", alt:"Athlete recovering from a sports injury"},
+    {n:"Post-Operative Rehabilitation", d:"Guided movement and strengthening after surgery, aligned with your surgeon's advice.", img:"1576091160399-112ba8d25d1d", alt:"Patient doing post-surgery rehabilitation exercises"},
+    {n:"Sciatica Management", d:"Targeted care for lower back and leg pain that travels along the sciatic nerve.", img:"1571019613454-1cb2f99b2d8b", alt:"Back and leg mobility exercise for sciatica"},
+    {n:"Arthritis Rehabilitation", d:"Movement and strengthening programs to help manage joint stiffness and day-to-day comfort.", img:"1505751172876-fa1923c5c528", alt:"Elderly patient doing gentle joint exercises"},
+    {n:"Paralysis Rehabilitation", d:"Supportive neurological rehabilitation to work on movement, balance and function.", img:"1599058917212-d750089bc07e", alt:"Physiotherapist assisting a patient with mobility exercises"},
+    {n:"Ankle & Muscle Injury Rehabilitation", d:"Recovery support for ankle sprains and muscle injuries, building strength and stability.", img:"1594381898411-846e7d193883", alt:"Ankle and leg stretching rehabilitation exercise"}
+  ];
+
+  var waIcon = '<svg><use href="#i-wa"/></svg>';
+  var boneSvg = '<div class="img-fallback"><svg><use href="#i-bone"/></svg></div>';
+
+  function waUrl(msg){ return "https://wa.me/"+NUM+"?text="+encodeURIComponent(msg); }
+
+  // Build treatment cards
+  var grid = document.getElementById("tGrid"), foot = document.getElementById("fTreat");
+  treatments.forEach(function(t,i){
+    var card = document.createElement("article");
+    card.className = "t-card reveal";
+    card.style.transitionDelay = ((i%4)*0.07)+"s";
+    var num = (i+1<10?"0":"")+(i+1);
+    var imgWrap = '<div class="t-img"><img loading="lazy" src="'+U(t.img)+'" alt="'+t.alt+'" width="700" height="480"><span class="t-num">'+num+'</span></div>';
+    card.innerHTML = imgWrap+
+      '<div class="t-body"><h3>'+t.n.replace("&","&amp;")+'</h3><p>'+t.d+'</p>'+
+      '<a class="btn btn-primary btn-sm wa-link" target="_blank" rel="noopener" href="#" data-msg="Hello VR PHYSIO CARE, I would like to enquire about '+t.n.replace(/"/g,"")+' treatment and book an appointment.">'+waIcon+'Enquire on WhatsApp</a></div>';
+    grid.appendChild(card);
+    var li = document.createElement("li");
+    li.innerHTML = '<a href="#treatments">'+t.n.replace("&","&amp;")+'</a>';
+    foot.appendChild(li);
+  });
+
+  // Wire WhatsApp links
+  document.querySelectorAll(".wa-link").forEach(function(a){
+    a.href = waUrl(a.getAttribute("data-msg") || "Hello VR PHYSIO CARE, I would like to enquire about booking a physiotherapy appointment.");
+  });
+
+  // Image fallback so no blank placeholders appear if a photo fails to load
+  document.querySelectorAll("img").forEach(function(img){
+    img.addEventListener("error", function(){
+      var p = img.parentNode;
+      img.style.display = "none";
+      if(!p.querySelector(".img-fallback")){ p.insertAdjacentHTML("afterbegin", boneSvg); }
+    }, {once:true});
+  });
+
+  // Header scroll state
+  var header = document.getElementById("header");
+  function onScroll(){ header.classList.toggle("scrolled", window.scrollY > 10); }
+  window.addEventListener("scroll", onScroll, {passive:true}); onScroll();
+
+  // Mobile menu
+  var burger = document.getElementById("burger"), menu = document.getElementById("menu");
+  function setMenu(open){
+    menu.classList.toggle("open", open);
+    burger.classList.toggle("open", open);
+    burger.setAttribute("aria-expanded", open ? "true":"false");
+  }
+  burger.addEventListener("click", function(){ setMenu(!menu.classList.contains("open")); });
+  menu.addEventListener("click", function(e){ if(e.target.closest("a")) setMenu(false); });
+  document.addEventListener("keydown", function(e){ if(e.key==="Escape") setMenu(false); });
+  window.addEventListener("resize", function(){ if(window.innerWidth>860) setMenu(false); });
+
+  // Active nav link
+  var links = Array.prototype.slice.call(document.querySelectorAll(".menu a.link"));
+  var secs = links.map(function(l){ return document.querySelector(l.getAttribute("href")); });
+  if("IntersectionObserver" in window){
+    var navIO = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(e.isIntersecting){
+          links.forEach(function(l){ l.classList.toggle("active", l.getAttribute("href")==="#"+e.target.id); });
+        }
+      });
+    },{rootMargin:"-45% 0px -50% 0px"});
+    secs.forEach(function(s){ if(s) navIO.observe(s); });
+  }
+
+  // Reveal on scroll
+  var reveals = document.querySelectorAll(".reveal");
+  if("IntersectionObserver" in window){
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } });
+    },{threshold:.12});
+    reveals.forEach(function(r){ io.observe(r); });
+  } else { reveals.forEach(function(r){ r.classList.add("in"); }); }
+
+  // FAQ accordion
+  var items = document.querySelectorAll(".faq-item");
+  items.forEach(function(item){
+    var q = item.querySelector(".faq-q"), a = item.querySelector(".faq-a");
+    q.addEventListener("click", function(){
+      var open = item.classList.contains("open");
+      items.forEach(function(o){
+        o.classList.remove("open");
+        o.querySelector(".faq-a").style.maxHeight = null;
+        o.querySelector(".faq-q").setAttribute("aria-expanded","false");
+      });
+      if(!open){
+        item.classList.add("open");
+        a.style.maxHeight = a.scrollHeight+"px";
+        q.setAttribute("aria-expanded","true");
+      }
+    });
+  });
+
+  // Floating WhatsApp tooltip
+  var tip = document.getElementById("waTip");
+  setTimeout(function(){ tip.classList.add("show"); setTimeout(function(){ tip.classList.remove("show"); }, 4500); }, 3500);
+
+  document.getElementById("yr").textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
